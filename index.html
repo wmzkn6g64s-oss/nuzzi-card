@@ -1,393 +1,284 @@
 
-
 <!DOCTYPE html>
-
 <html lang="it">
-
 <head>
-
 <meta charset="UTF-8">
-
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Nuzzi Card</title>
 
 <style>
-
-* {
-
-  box-sizing: border-box;
-
-}
+* { box-sizing: border-box; }
 
 body {
-
   margin: 0;
-
+  padding: 22px 14px;
   min-height: 100vh;
-
   background: #e9edf3;
-
   font-family: Arial, sans-serif;
-
-  display: flex;
-
-  align-items: center;
-
-  justify-content: center;
-
-  padding: 20px;
-
+  color: #173b70;
 }
 
 .container {
-
   width: 100%;
-
   max-width: 650px;
+  margin: 20px auto;
+}
 
+h2 {
+  text-align: center;
+  color: #173b70;
 }
 
 .card {
-
-  background: linear-gradient(135deg, #ffffff, #edf2fa);
-
+  background: linear-gradient(135deg,#fff,#edf2fa);
   border: 2px solid #173b70;
-
-  border-radius: 18px;
-
-  padding: 24px;
-
-  box-shadow: 0 8px 25px rgba(0,0,0,.15);
-
-  overflow: hidden;
-
+  border-radius: 17px;
+  padding: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,.13);
 }
 
 .header {
-
   display: flex;
-
-  align-items: center;
-
   justify-content: space-between;
-
-  gap: 12px;
-
-  color: #173b70;
-
-  font-size: 12px;
-
+  align-items: center;
+  gap: 10px;
+  font-size: 11px;
   font-weight: bold;
-
-  text-transform: uppercase;
-
 }
 
 .logo {
-
   width: 65px;
-
   height: 65px;
-
   object-fit: contain;
-
 }
 
 .title {
-
   text-align: center;
-
   color: #102f60;
-
   font-family: Impact, "Arial Black", sans-serif;
-
-  font-size: clamp(42px, 10vw, 76px);
-
-  font-weight: 900;
-
+  font-size: clamp(42px,10vw,76px);
   font-style: italic;
-
   letter-spacing: -3px;
-
-  line-height: 1;
-
-  margin: 24px 0;
-
-  text-transform: uppercase;
-
+  margin: 22px 0;
   text-shadow: 2px 3px 0 #c5d3e8;
-
 }
 
 .school {
-
-  color: #173b70;
-
-  font-weight: bold;
-
-  font-size: 12px;
-
   text-align: center;
-
-  letter-spacing: 1px;
-
+  font-size: 11px;
+  font-weight: bold;
 }
 
 .divider {
-
   height: 2px;
-
   background: #173b70;
-
   margin: 15px 0;
-
 }
 
 label {
-
   display: block;
-
-  color: #173b70;
-
   font-size: 11px;
-
   font-weight: bold;
-
-  margin-bottom: 5px;
-
+  margin: 12px 0 5px;
   text-transform: uppercase;
-
 }
 
 input, select {
-
   width: 100%;
-
-  padding: 11px;
-
+  padding: 12px;
   border: 1px solid #b7c5d9;
-
-  border-radius: 6px;
-
+  border-radius: 7px;
   background: white;
-
-  font-size: 15px;
-
-  color: #172b49;
-
-}
-
-.field {
-
-  margin-bottom: 14px;
-
+  font-size: 16px;
 }
 
 .row {
-
   display: grid;
-
   grid-template-columns: 1fr 1fr;
-
   gap: 12px;
+}
 
+.data {
+  color: #152e52;
+  font-size: 17px;
+  font-weight: bold;
+  min-height: 22px;
+  overflow-wrap: anywhere;
+}
+
+.field {
+  margin-bottom: 12px;
 }
 
 .year {
-
   text-align: right;
-
   font-size: 11px;
-
   font-weight: bold;
-
-  color: #173b70;
-
   margin-top: 15px;
+}
 
+.qr {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.qr img {
+  width: 85px;
+  height: 85px;
+  padding: 4px;
+  background: white;
+  border: 1px solid #d5dce5;
 }
 
 button {
-
   width: 100%;
-
   padding: 14px;
-
   border: 0;
-
   border-radius: 8px;
-
   background: #173b70;
-
   color: white;
-
   font-size: 15px;
-
   font-weight: bold;
-
   margin-top: 16px;
-
   cursor: pointer;
-
 }
 
-@media (max-width: 420px) {
-
-  .card { padding: 16px; }
-
-  .logo { width: 48px; height: 48px; }
-
-  .title { letter-spacing: -2px; }
-
+.secondary {
+  background: #52657e;
 }
 
+.hidden {
+  display: none;
+}
+
+@media print {
+  body { background: white; }
+  button { display: none; }
+  .container { margin: 0 auto; }
+}
 </style>
-
 </head>
 
 <body>
-
 <div class="container">
 
-<div class="card">
+<h2 id="formTitle">CREA LA TUA NUZZI CARD</h2>
 
-  <div class="header">
-
-    <img class="logo"
-
-      src="66d61a80-c5a2-45c7-99c7-de72accd740b.jpeg"
-
-      alt="Logo Nuzzi">
-
-    <span>LICEO SCIENTIFICO<br>R. NUZZI – ANDRIA</span>
-
-  </div>
-
-  <h1 class="title">NUZZI CARD</h1>
-
-  <div class="school">TESSERA PERSONALE</div>
-
-  <div class="divider"></div>
-
-  <div class="field">
-
+<div id="form">
+  <div class="card">
     <label for="nome">Nome e cognome</label>
-
     <input id="nome" type="text" placeholder="Inserisci nome e cognome">
 
+    <div class="row">
+      <div>
+        <label for="classe">Classe</label>
+        <select id="classe">
+          <option value="">Seleziona</option>
+          <option>1ª</option>
+          <option>2ª</option>
+          <option>3ª</option>
+          <option>4ª</option>
+          <option>5ª</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="sezione">Sezione</label>
+        <select id="sezione">
+          <option value="">Seleziona</option>
+          <option>A</option>
+          <option>B</option>
+          <option>C</option>
+          <option>D</option>
+          <option>E</option>
+          <option>ASA</option>
+          <option>BSA</option>
+          <option>CSA</option>
+          <option>DSA</option>
+          <option>ESA</option>
+        </select>
+      </div>
+    </div>
   </div>
 
-  <div class="row">
-
-    <div class="field">
-
-      <label for="classe">Classe</label>
-
-      <select id="classe">
-
-        <option value="">Seleziona</option>
-
-        <option>1ª</option>
-
-        <option>2ª</option>
-
-        <option>3ª</option>
-
-        <option>4ª</option>
-
-        <option>5ª</option>
-
-      </select>
-
-    </div>
-
-    <div class="field">
-
-      <label for="sezione">Sezione</label>
-
-      <select id="sezione">
-
-        <option value="">Seleziona</option>
-
-        <option>A</option>
-
-        <option>B</option>
-
-        <option>C</option>
-
-        <option>D</option>
-
-        <option>E</option>
-
-        <option>ASA</option>
-
-        <option>BSA</option>
-
-        <option>CSA</option>
-
-        <option>DSA</option>
-
-        <option>ESA</option>
-
-      </select>
-
-    </div>
-
-  </div>
-
-  <div class="divider"></div>
-
-<div style="text-align:center; margin-top:15px;">
-
-  <img
-
-    src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=NUZZI-CARD-DEMO"
-
-    alt="QR demo"
-
-    style="width:100px; height:100px;"
-
-  >
-
-  <p style="font-size:10px; color:#173b70; font-weight:bold;">
-
-    QR CODE
-
-  </p>
-
-</div>  <div class="year">A.S. 2027/28</div>
-
+  <button onclick="creaCard()">VISUALIZZA LA MIA CARD</button>
 </div>
 
-<button onclick="creaCard()">VISUALIZZA LA MIA CARD</button>
+<div id="risultato" class="hidden">
+
+  <div class="card">
+
+    <div class="header">
+      <img class="logo"
+        src="66d61a80-c5a2-45c7-99c7-de72accd740b.jpeg"
+        alt="Logo Nuzzi">
+      <span>LICEO SCIENTIFICO<br>R. NUZZI – ANDRIA</span>
+    </div>
+
+    <h1 class="title">NUZZI CARD</h1>
+
+    <div class="school">TESSERA PERSONALE</div>
+    <div class="divider"></div>
+
+    <div class="field">
+      <label>Nome e cognome</label>
+      <div class="data" id="mostraNome"></div>
+    </div>
+
+    <div class="row">
+      <div>
+        <label>Classe</label>
+        <div class="data" id="mostraClasse"></div>
+      </div>
+      <div>
+        <label>Sezione</label>
+        <div class="data" id="mostraSezione"></div>
+      </div>
+    </div>
+
+    <div class="qr">
+      <img
+        src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=NUZZI-CARD-DEMO"
+        alt="QR dimostrativo">
+    </div>
+
+    <div class="year">A.S. 2027/28</div>
+
+  </div>
+
+  <button onclick="window.print()">STAMPA LA CARD</button>
+  <button class="secondary" onclick="modifica()">MODIFICA DATI</button>
+
+</div>
 
 </div>
 
 <script>
-
 function creaCard() {
-
   const nome = document.getElementById("nome").value.trim();
-
   const classe = document.getElementById("classe").value;
-
   const sezione = document.getElementById("sezione").value;
 
   if (!nome || !classe || !sezione) {
-
     alert("Compila tutti i campi!");
-
     return;
-
   }
 
-  alert("Dati inseriti correttamente! La tua Nuzzi Card è pronta per l'anteprima.");
+  document.getElementById("mostraNome").textContent = nome;
+  document.getElementById("mostraClasse").textContent = classe;
+  document.getElementById("mostraSezione").textContent = sezione;
 
+  document.getElementById("form").classList.add("hidden");
+  document.getElementById("formTitle").classList.add("hidden");
+  document.getElementById("risultato").classList.remove("hidden");
 }
 
+function modifica() {
+  document.getElementById("risultato").classList.add("hidden");
+  document.getElementById("form").classList.remove("hidden");
+  document.getElementById("formTitle").classList.remove("hidden");
+}
 </script>
 
 </body>
-
 </html>
