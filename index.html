@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+
+<html lang="it">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Nuzzi Card</title>
+
+<style>
+
+* { box-sizing: border-box; }
+
+body {
+
+  margin: 0;
+
+  font-family: Arial, sans-serif;
+
+  background: #f2f6fc;
+
+  color: #102d55;
+
+}
+
+header {
+
+  background: #103d78;
+
+  color: white;
+
+  padding: 35px 20px;
+
+  text-align: center;
+
+}
+
+header h1 { font-size: 34px; }
+
+main {
+
+  max-width: 440px;
+
+  margin: 30px auto;
+
+  padding: 20px;
+
+}
+
+.card {
+
+  background: linear-gradient(130deg,#164d91,#092b59);
+
+  color: white;
+
+  padding: 25px;
+
+  border-radius: 18px;
+
+  margin-bottom: 25px;
+
+}
+
+.card h2 { font-size: 27px; }
+
+input, select, button {
+
+  width: 100%;
+
+  padding: 14px;
+
+  margin: 8px 0;
+
+  border-radius: 9px;
+
+  font-size: 16px;
+
+}
+
+button {
+
+  background: #164d91;
+
+  color: white;
+
+  border: none;
+
+  font-weight: bold;
+
+}
+
+footer {
+
+  text-align: center;
+
+  padding: 25px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+  <h1>NUZZI CARD</h1>
+
+  <p>Liceo Scientifico R. Nuzzi</p>
+
+  <p>Studia • Vivi • Risparmia</p>
+
+</header>
+
+<main>
+
+<div class="card">
+
+  <h2>NUZZI CARD</h2>
+
+  <p>LICEO SCIENTIFICO R. NUZZI</p>
+
+  <hr>
+
+  <p id="nome">NOME COGNOME</p>
+
+  <p id="classe">CLASSE</p>
+
+  <p>STUDIA • VIVI • RISPARMIA</p>
+
+</div>
+
+<h2>Richiedi la tua carta</h2>
+
+<p>Inserisci i tuoi dati:</p>
+
+<input id="n" placeholder="Nome e cognome">
+
+<select id="c">
+
+  <option value="">Seleziona la classe</option>
+
+  <option>1ª</option>
+
+  <option>2ª</option>
+
+  <option>3ª</option>
+
+  <option>4ª</option>
+
+  <option>5ª</option>
+
+</select>
+
+<button onclick="
+
+document.getElementById('nome').innerText =
+
+document.getElementById('n').value || 'NOME COGNOME';
+
+document.getElementById('classe').innerText =
+
+document.getElementById('c').value || 'CLASSE';
+
+">
+
+VISUALIZZA ANTEPRIMA
+
+</button>
+
+</main>
+
+<footer>
+
+NUZZI CARD © 2026
+
+</footer>
+
+</body>
+
+</html>
