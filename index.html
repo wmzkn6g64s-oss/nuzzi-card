@@ -1,3 +1,5 @@
+
+
 <!DOCTYPE html>
 
 <html lang="it">
@@ -6,97 +8,237 @@
 
 <meta charset="UTF-8">
 
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Nuzzi Card</title>
 
 <style>
 
-* { box-sizing: border-box; }
+* {
+
+  box-sizing: border-box;
+
+}
 
 body {
 
   margin: 0;
 
+  min-height: 100vh;
+
+  background: #e9edf3;
+
   font-family: Arial, sans-serif;
 
-  background: #f2f6fc;
+  display: flex;
 
-  color: #102d55;
+  align-items: center;
 
-}
-
-header {
-
-  background: #103d78;
-
-  color: white;
-
-  padding: 35px 20px;
-
-  text-align: center;
-
-}
-
-header h1 { font-size: 34px; }
-
-main {
-
-  max-width: 440px;
-
-  margin: 30px auto;
+  justify-content: center;
 
   padding: 20px;
 
 }
 
-.card {
-
-  background: linear-gradient(130deg,#164d91,#092b59);
-
-  color: white;
-
-  padding: 25px;
-
-  border-radius: 18px;
-
-  margin-bottom: 25px;
-
-}
-
-.card h2 { font-size: 27px; }
-
-input, select, button {
+.container {
 
   width: 100%;
 
-  padding: 14px;
+  max-width: 650px;
 
-  margin: 8px 0;
+}
 
-  border-radius: 9px;
+.card {
 
-  font-size: 16px;
+  background: linear-gradient(135deg, #ffffff, #edf2fa);
+
+  border: 2px solid #173b70;
+
+  border-radius: 18px;
+
+  padding: 24px;
+
+  box-shadow: 0 8px 25px rgba(0,0,0,.15);
+
+  overflow: hidden;
+
+}
+
+.header {
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 12px;
+
+  color: #173b70;
+
+  font-size: 12px;
+
+  font-weight: bold;
+
+  text-transform: uppercase;
+
+}
+
+.logo {
+
+  width: 65px;
+
+  height: 65px;
+
+  object-fit: contain;
+
+}
+
+.title {
+
+  text-align: center;
+
+  color: #102f60;
+
+  font-family: Impact, "Arial Black", sans-serif;
+
+  font-size: clamp(42px, 10vw, 76px);
+
+  font-weight: 900;
+
+  font-style: italic;
+
+  letter-spacing: -3px;
+
+  line-height: 1;
+
+  margin: 24px 0;
+
+  text-transform: uppercase;
+
+  text-shadow: 2px 3px 0 #c5d3e8;
+
+}
+
+.school {
+
+  color: #173b70;
+
+  font-weight: bold;
+
+  font-size: 12px;
+
+  text-align: center;
+
+  letter-spacing: 1px;
+
+}
+
+.divider {
+
+  height: 2px;
+
+  background: #173b70;
+
+  margin: 15px 0;
+
+}
+
+label {
+
+  display: block;
+
+  color: #173b70;
+
+  font-size: 11px;
+
+  font-weight: bold;
+
+  margin-bottom: 5px;
+
+  text-transform: uppercase;
+
+}
+
+input, select {
+
+  width: 100%;
+
+  padding: 11px;
+
+  border: 1px solid #b7c5d9;
+
+  border-radius: 6px;
+
+  background: white;
+
+  font-size: 15px;
+
+  color: #172b49;
+
+}
+
+.field {
+
+  margin-bottom: 14px;
+
+}
+
+.row {
+
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 12px;
+
+}
+
+.year {
+
+  text-align: right;
+
+  font-size: 11px;
+
+  font-weight: bold;
+
+  color: #173b70;
+
+  margin-top: 15px;
 
 }
 
 button {
 
-  background: #164d91;
+  width: 100%;
+
+  padding: 14px;
+
+  border: 0;
+
+  border-radius: 8px;
+
+  background: #173b70;
 
   color: white;
 
-  border: none;
+  font-size: 15px;
 
   font-weight: bold;
 
+  margin-top: 16px;
+
+  cursor: pointer;
+
 }
 
-footer {
+@media (max-width: 420px) {
 
-  text-align: center;
+  .card { padding: 16px; }
 
-  padding: 25px;
+  .logo { width: 48px; height: 48px; }
+
+  .title { letter-spacing: -2px; }
 
 }
 
@@ -106,88 +248,128 @@ footer {
 
 <body>
 
-<header>
-
-  <h1>NUZZI CARD</h1>
-
-  <p>Liceo Scientifico R. Nuzzi</p>
-
-  <p>Studia • Vivi • Risparmia</p>
-
-</header>
-
-<main>
+<div class="container">
 
 <div class="card">
 
-  <h2>NUZZI CARD</h2>
+  <div class="header">
 
-  <p>LICEO SCIENTIFICO R. NUZZI</p>
+    <img class="logo"
 
-  <hr>
+      src="66d61a80-c5a2-45c7-99c7-de72accd740b.jpeg"
 
-  <p id="nome">NOME COGNOME</p>
+      alt="Logo Nuzzi">
 
-  <p id="classe">CLASSE</p>
+    <span>LICEO SCIENTIFICO<br>R. NUZZI – ANDRIA</span>
 
-  <p>STUDIA • VIVI • RISPARMIA</p>
+  </div>
+
+  <h1 class="title">NUZZI CARD</h1>
+
+  <div class="school">TESSERA PERSONALE</div>
+
+  <div class="divider"></div>
+
+  <div class="field">
+
+    <label for="nome">Nome e cognome</label>
+
+    <input id="nome" type="text" placeholder="Inserisci nome e cognome">
+
+  </div>
+
+  <div class="row">
+
+    <div class="field">
+
+      <label for="classe">Classe</label>
+
+      <select id="classe">
+
+        <option value="">Seleziona</option>
+
+        <option>1ª</option>
+
+        <option>2ª</option>
+
+        <option>3ª</option>
+
+        <option>4ª</option>
+
+        <option>5ª</option>
+
+      </select>
+
+    </div>
+
+    <div class="field">
+
+      <label for="sezione">Sezione</label>
+
+      <select id="sezione">
+
+        <option value="">Seleziona</option>
+
+        <option>A</option>
+
+        <option>B</option>
+
+        <option>C</option>
+
+        <option>D</option>
+
+        <option>E</option>
+
+        <option>ASA</option>
+
+        <option>BSA</option>
+
+        <option>CSA</option>
+
+        <option>DSA</option>
+
+        <option>ESA</option>
+
+      </select>
+
+    </div>
+
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="year">A.S. 2027/28</div>
 
 </div>
 
-<h2>Richiedi la tua carta</h2>
+<button onclick="creaCard()">VISUALIZZA LA MIA CARD</button>
 
-<p>Inserisci i tuoi dati:</p>
+</div>
 
-<input id="n" placeholder="Nome e cognome">
+<script>
 
-<select id="c">
+function creaCard() {
 
-  <option value="">Seleziona la classe</option>
+  const nome = document.getElementById("nome").value.trim();
 
-  <option>1ª</option>
+  const classe = document.getElementById("classe").value;
 
-  <option>2ª</option>
+  const sezione = document.getElementById("sezione").value;
 
-  <option>3ª</option>
+  if (!nome || !classe || !sezione) {
 
-  <option>4ª</option>
+    alert("Compila tutti i campi!");
 
-  <option>5ª</option>
+    return;
 
-</select>
+  }
 
-<button onclick="
+  alert("Dati inseriti correttamente! La tua Nuzzi Card è pronta per l'anteprima.");
 
-document.getElementById('nome').innerText =
+}
 
-document.getElementById('n').value || 'NOME COGNOME';
+</script>
 
-document.getElementById('classe').innerText =
-
-document.getElementById('c').value || 'CLASSE';
-
-">
-
-VISUALIZZA ANTEPRIMA
-
-</button>
-
-</main>
-
-<footer>
-
-NUZZI CARD © 2026
-
-</footer>
-
-<img 
-
-  src="66d61a80-c5a2-45c7-99c7-de72accd740b.jpeg"
-
-  alt="Logo Liceo Nuzzi"
-
-  style="width:120px; display:block; margin:20px auto;"
-
-></body>
+</body>
 
 </html>
